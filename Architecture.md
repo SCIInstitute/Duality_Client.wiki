@@ -13,3 +13,7 @@ In Duality, the concept of an object which must be loaded from data, e.g., a `Ge
 ## Rendering
 
 [[https://github.com/SCIInstitute/Duality_Client/blob/master/doc/Duality2.png]]
+
+The diagram shows the situation for 2d-rendering. The situation for 3d-rendering is completely analogous. The names of the corresponding classes have the suffix "3D" instead of "2D".
+
+Rendering is performed by traversing the list of `SceneNode`s which constitute the scene and dispatching the rendering of each node to a renderer of the apprpopriate type. `RenderDispatcher2D` dispatches the rendering to either a `GeometryRenderer2D` or a `VolumeRenderer2D`. `RenderParameters2D` contains information that determines how the scene is rendered, e.g., the currently selected slice, rotation, translation, zoom, etc. `MVP2D` is responsible for calculating the model-view-projection matrix.
