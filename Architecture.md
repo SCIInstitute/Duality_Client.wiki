@@ -1,5 +1,7 @@
 ## Server Communication and Scene Parsing
 
+[[https://github.com/SCIInstitute/Duality_Client/blob/master/doc/Duality0.png]]
+
 The `SceneLoader` connects to the server. The server provides the `SceneLoader` with `SceneMetadata` for each scene the server knows. When the user selects a scene, the `SceneLoader` downloads the corrsponding scene definition JSON from the server. The JSON is parsed using a `SceneParser`; the output is a `Scene`. The `SceneLoader` owns the currently loaded `Scene` and creates a `SceneController2D` and a `SceneController3D`. `SceneController2D` and a `SceneController3D` are the interfaces through which the 2d-view and the 3d-view interact with the loaded scene.
 
 ## Scene Composition and Data Retrieval
