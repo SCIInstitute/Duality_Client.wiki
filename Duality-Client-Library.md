@@ -1,0 +1,1 @@
+Duality Client is a library component used by the [Duality iOS front end](https://github.com/SCIInstitute/Duality_iosFrontend). It provides interfaces to the [Duality server](https://github.com/SCIInstitute/Duality_Server) and to the renderers. Use this library if you want to create a new type of front end for the Duality system. Otherwise, use the iOS front end and the server.
